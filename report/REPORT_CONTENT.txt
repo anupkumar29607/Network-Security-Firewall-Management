@@ -1,0 +1,53 @@
+NETWORK SECURITY & FIREWALL MANAGEMENT
+Lab Report
+
+1. Introduction
+This project demonstrates basic password security concepts, controlled password attack simulations, password salting and hashing, and firewall rule management.
+
+2. Objectives
+- Check password strength.
+- Demonstrate a local brute-force attack.
+- Demonstrate a local dictionary attack.
+- Demonstrate password salting and hashing.
+- Simulate firewall allow/block decisions.
+- Provide security recommendations.
+
+3. Technologies Used
+- Python
+- Python standard library
+- PBKDF2-SHA256
+- Local wordlist
+- Simulated firewall rules
+
+4. Modules
+Password Strength Checker:
+Checks password length and character diversity.
+
+Brute-Force Simulation:
+Tests combinations from a limited local character set against a locally supplied password.
+
+Dictionary Attack:
+Tests entries from the project's local password wordlist.
+
+Salting & Hashing:
+Creates a random salt and derives a PBKDF2-SHA256 password hash.
+
+Firewall Simulation:
+Maintains local IP-based rules and returns ALLOW or BLOCK decisions.
+
+5. Testing
+Take screenshots showing:
+- Weak password result.
+- Strong password result.
+- Brute-force password found.
+- Dictionary password found.
+- Hash and salt generation.
+- Successful/failed password verification.
+- Firewall BLOCK decision.
+- Security recommendations.
+
+6. Security Recommendations
+Use long unique passwords, password hashing with unique salts, multi-factor authentication, account lockout/rate limiting, regular firewall rule review, and monitoring of suspicious activity.
+
+7. Conclusion
+The project demonstrates how weak passwords can be discovered through controlled simulations and why strong password policies, secure password storage, and network access controls are important.
